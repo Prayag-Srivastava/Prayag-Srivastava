@@ -148,13 +148,11 @@ Worked on **Bharat Tech League (BTL) 2026**, a nationwide hackathon management p
 
 ### Contribution Activity
 
-![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=Prayag-Srivastava&theme=tokyo-night&hide_border=true&area=true)
+![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prayag-Srivastava&theme=tokyonight)
 
 ### Contribution Calendar
 
 ![GitHub Contribution Calendar](https://ghchart.rshah.org/Prayag-Srivastava)
-
----
 
 ## Let's Connect
 
