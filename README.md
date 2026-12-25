@@ -142,14 +142,13 @@ Worked on **Bharat Tech League (BTL) 2026**, a nationwide hackathon management p
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats-jet-zeta-73.vercel.app/api?username=Prayag-Srivastava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
 ![Most Used Languages](https://github-readme-stats-jet-zeta-73.vercel.app/api/top-langs/?username=Prayag-Srivastava&layout=compact&theme=tokyonight&hide_border=true&count_private=true)
 
 ---
 
 ## Let's Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prayag-srivastava.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prayag-srivastava-30b57a333/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prayag-Srivastava)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/prayag_161)
