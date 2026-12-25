@@ -1,150 +1,155 @@
-# Prayag Srivastava
+# Hey there, I'm Prayag!
 
 **Software Engineer | Backend & Distributed Systems | AI Systems Builder**
 
-B.Tech Computer Science student at **IIIT Nagpur (2024–2028)**, passionate about building reliable backend systems, distributed infrastructure, and intelligent AI applications.
+I'm a B.Tech Computer Science student at **IIIT Nagpur** (Class of 2028) passionate about building reliable backend systems, distributed infrastructure, and intelligent AI applications.
 
-I enjoy working at the intersection of systems engineering and applied AI — from designing fault-tolerant job queues and optimizing database operations to building multi-agent systems that solve real-world problems.
-
-Currently exploring distributed systems, concurrency, database internals, and production-grade AI architectures.
+I enjoy going beyond frameworks to understand how systems work internally — from database transactions and concurrency to multi-agent orchestration and fault-tolerant architectures.
 
 ---
 
-## Current Focus
+## What I'm Currently Building
 
-- Building **Dispatch**, a distributed background job queue in Go and PostgreSQL.
-- Developing multi-agent AI systems using LangGraph, RAG, and LLM orchestration.
-- Deepening my understanding of concurrency, operating systems, database internals, and system design.
-- Solving Data Structures and Algorithms problems and improving competitive programming skills.
+### [Dispatch](https://github.com/Prayag-Srivastava/Dispatch) — Distributed Background Job Queue
 
----
+**Go | PostgreSQL | Docker | Testcontainers**
 
-## Featured Projects
+Building a distributed job processing system focused on reliability, concurrency, and fault tolerance.
 
-### 1. Dispatch — Distributed Background Job Queue
+- PostgreSQL-backed persistent queue with concurrent job claiming using `FOR UPDATE SKIP LOCKED`.
+- Idempotent job submission with transactional database operations.
+- Lease-based execution, heartbeats, automatic crash recovery, and fencing tokens.
+- Automatic retries with exponential backoff, jitter, and dead-letter replay.
+- HMAC-SHA256 signed webhooks with replay protection and SSRF safeguards.
+- Observability with Prometheus, Grafana, structured logging, and Go pprof.
+- Eight extensions exploring scheduling, notifications, queue optimizations, and a React monitoring dashboard.
 
-**Go | PostgreSQL | Docker | Testcontainers | Prometheus | Grafana**
+[**Explore Dispatch →**](https://github.com/Prayag-Srivastava/Dispatch)
 
-Designed and built a distributed background job processing system in Go, using PostgreSQL as the persistent queue and coordination layer.
+### [PitchProbe](https://github.com/Prayag-Srivastava/pitchprobe) — Multi-Agent AI Research Platform
 
-- Implemented authenticated, idempotent job submission with transactional database operations.
-- Engineered concurrent job claiming using PostgreSQL `FOR UPDATE SKIP LOCKED`.
-- Built lease-based execution with periodic heartbeats and automatic recovery of abandoned jobs.
-- Implemented attempt-based fencing tokens to prevent stale workers from modifying jobs after ownership changes.
-- Developed automatic retries with exponential backoff, jitter, dead-letter handling, and job replay.
-- Secured webhook delivery using HMAC-SHA256 signatures, timestamp-based replay protection, and SSRF safeguards.
-- Added observability through Prometheus metrics, Grafana dashboards, structured logging, and Go pprof.
-- Explored additional capabilities through eight extensions, including queue optimizations, notifications, scheduling, and a React monitoring dashboard.
+**LangGraph | LangChain | FastAPI | PostgreSQL | Redis | ChromaDB**
 
-**Key Engineering Concepts:** Distributed coordination, concurrency control, fault tolerance, database transactions, at-least-once delivery, and system observability.
+Built a multi-agent AI startup analyst that automates market, competitor, risk, and team research to generate structured investment memos.
 
-[GitHub Repository](https://github.com/Prayag-Srivastava/Dispatch)
+- Multi-agent orchestration with parallel research agents and supervisor-driven coordination.
+- Fact-check, critic, and debate agents with iterative revision loops.
+- RAG pipelines over uploaded pitch decks using ChromaDB and vector embeddings.
+- Human-in-the-loop approvals with PostgreSQL checkpointing.
+- Real-time agent streaming using Socket.io and BullMQ/Redis.
+- Model routing, token budgets, and Groq-to-Gemini failover.
+- 129 automated tests in CI.
 
-### 2. PitchProbe — Multi-Agent AI Research Platform
-
-**LangGraph | LangChain | FastAPI | Next.js | PostgreSQL | Redis | ChromaDB**
-
-Built a multi-agent AI startup analyst that automates startup, market, competitor, and risk research to generate structured investment memos.
-
-- Designed a multi-agent architecture with parallel market, risk, and team analysis agents.
-- Implemented fact-checking, critic, and debate agents with iterative revision loops.
-- Integrated RAG over uploaded pitch decks using ChromaDB and vector embeddings.
-- Implemented human-in-the-loop approval with PostgreSQL checkpointing.
-- Built real-time agent streaming using Socket.io and BullMQ/Redis.
-- Implemented per-agent model routing, token budgets, and Groq-to-Gemini failover.
-- Added 129 automated tests in CI.
-
-**Key Engineering Concepts:** Multi-agent orchestration, RAG, tool calling, agent coordination, checkpointing, and LLM reliability.
-
-[Live Application](https://pitchprobe.vercel.app/) | [GitHub Repository](https://github.com/Prayag-Srivastava/pitchprobe)
-
-### 3. Prashikshan — AI-Powered Internship Management Platform
-
-**React | Next.js | Node.js | Express.js | PostgreSQL | Gemini API**
-
-Built an AI-powered, NEP-compliant internship management platform as part of the team that won Smart India Hackathon 2025.
-
-- Developed a full-stack platform covering authentication, internship applications, tracking, and dashboards.
-- Integrated Gemini API with structured JSON output for skill-gap analysis and personalized learning roadmaps.
-- Implemented intelligent internship matching and automated report generation.
-- Contributed to AI modules, REST API integration, and database schema design.
-
-**Achievement:** National Winner — Smart India Hackathon 2025.
+[**Live Application**](https://pitchprobe.vercel.app/) | [**GitHub Repository →**](https://github.com/Prayag-Srivastava/pitchprobe)
 
 ---
 
 ## Experience
 
 ### Software Developer Intern — Teckybot
-
 **January 2026 – July 2026**
 
-Worked on Bharat Tech League (BTL) 2026, a nationwide hackathon management platform, as part of a six-member core technical team.
+Worked on **Bharat Tech League (BTL) 2026**, a nationwide hackathon management platform, as part of a six-member core technical team.
 
 - Led frontend development using React, Next.js, TypeScript, Tailwind CSS, and ShadCN UI.
-- Built modular interfaces for participant, judge, and administrator dashboards.
-- Engineered RESTful APIs using Node.js, Express.js, PostgreSQL, and Prisma ORM.
-- Optimized database performance through connection pool tuning and query optimization identified using k6 load testing.
+- Built modular participant, judge, and administrator dashboards.
+- Engineered REST APIs using Node.js, Express.js, PostgreSQL, and Prisma ORM.
+- Improved database performance through connection pool tuning and query optimization identified using k6 load testing.
 - Integrated Razorpay payment webhooks and AWS S3 storage.
-- Managed multi-service deployment across Vercel, Render, and Supabase using Docker and Git.
+- Managed deployments across Vercel, Render, and Supabase using Docker and Git.
 
 ---
 
-## Technical Skills
+## Highlights
 
-**Languages**
-
-Go, C++, Python, TypeScript, JavaScript, C, SQL
-
-**Backend & Systems**
-
-Go, Node.js, Express.js, FastAPI, REST APIs, WebSockets, Socket.io, BullMQ, Concurrency, Distributed Systems
-
-**Frontend**
-
-React.js, Next.js, Tailwind CSS, ShadCN UI
-
-**AI & LLM Engineering**
-
-LangChain, LangGraph, Multi-Agent Systems, RAG, Vector Embeddings, ChromaDB, Tool Calling, Human-in-the-Loop, Structured Outputs
-
-**Databases & Infrastructure**
-
-PostgreSQL, Redis, Prisma ORM, AWS EC2, AWS S3, Supabase, Neon, Docker
-
-**Developer Tools**
-
-Git, GitHub, Linux, Postman, k6, Testcontainers, CI/CD
-
-**Computer Science Fundamentals**
-
-Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks, Database Transactions
+| Achievement | Details |
+|:---|:---|
+| **National Winner** | Smart India Hackathon 2025 — Built Prashikshan, an AI-powered internship management platform |
+| **Singapore–India Hackathon 2026** | Selected among India's Top 60 students to represent India at Singapore Management University |
+| **CodeChef 3-Star** | Competitive programming rating: **1614** |
+| **Runner-up** | Maze Solver Robot Competition, Abhikalpan, IIIT Jabalpur |
+| **Academic Excellence** | CGPA: **8.75/10** at IIIT Nagpur (till Semester V) |
+| **Class XII** | 97.2% — CBSE |
 
 ---
 
-## Achievements
+## Tech Stack
 
-- **National Winner — Smart India Hackathon 2025:** Built Prashikshan, an AI-powered internship management platform.
-- **Singapore–India Hackathon 2026:** Selected among the Top 60 students across India to represent India at the 4th Singapore–India Hackathon, hosted at Singapore Management University.
-- **CodeChef 3-Star:** Competitive programmer with a rating of 1614.
-- **Runner-up:** Maze Solver Robot Competition at Abhikalpan, IIIT Jabalpur.
-- **Academic Excellence:** CGPA of 8.75/10 through Semester V at IIIT Nagpur.
-- **Class XII:** 97.2% in CBSE board examinations.
+### Languages
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![ShadCN](https://img.shields.io/badge/ShadCN_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+
+### Backend & Systems
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-333333?style=for-the-badge)
+
+### AI & LLM Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+### Databases & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech Stack |
+|:---|:---|:---|
+| [**Dispatch**](https://github.com/Prayag-Srivastava/Dispatch) | Distributed background job queue with fault tolerance and crash recovery | Go, PostgreSQL, Docker |
+| [**PitchProbe**](https://github.com/Prayag-Srivastava/pitchprobe) | Multi-agent AI platform for startup and market research | LangGraph, FastAPI, ChromaDB, Redis |
+| **Prashikshan** | NEP-compliant AI internship management platform; SIH 2025 National Winner | React, Node.js, PostgreSQL, Gemini API |
+| **BTL 2026** | Nationwide hackathon management platform | Next.js, Express, Prisma, PostgreSQL, Docker |
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Prayag-Srivastava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Prayag-Srivastava\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prayag-Srivastava&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prayag-Srivastava\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages"/> \</p>
+| GitHub Stats | Most Used Languages |
+|:---:|:---:|
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prayag-Srivastava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prayag-Srivastava&layout=compact&theme=tokyonight&hide_border=true) |
 
 ---
 
-## Connect With Me
+## Let's Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/prayag-srivastava-30b57a333/](https://www.linkedin.com/in/prayag-srivastava-30b57a333/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Prayag-Srivastava](https://github.com/Prayag-Srivastava)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.codechef.com/users/prayag_161](https://www.codechef.com/users/prayag_161)">     \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>   \</a>   \<a href="mailto\:srivastavaprayag16\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prayag-srivastava-30b57a333/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prayag-Srivastava)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/prayag_161)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srivastavaprayag16@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building systems, understanding what happens underneath, and making things work at scale.\</i>
-\</p>
+> Building systems, understanding what happens underneath, and making things work at scale.
