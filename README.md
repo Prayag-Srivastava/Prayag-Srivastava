@@ -24,7 +24,7 @@ Building a distributed job processing system focused on reliability, concurrency
 - Observability with Prometheus, Grafana, structured logging, and Go pprof.
 - Eight extensions exploring scheduling, notifications, queue optimizations, and a React monitoring dashboard.
 
-[**Explore Dispatch →**](https://github.com/Prayag-Srivastava/Dispatch)
+[**Explore Dispatch**](https://github.com/Prayag-Srivastava/Dispatch)
 
 ### [PitchProbe](https://github.com/Prayag-Srivastava/pitchprobe) - Multi-Agent AI Research Platform
 
@@ -40,7 +40,7 @@ Built a multi-agent AI startup analyst that automates market, competitor, risk, 
 - Model routing, token budgets, and Groq-to-Gemini failover.
 - 129 automated tests in CI.
 
-[**Live Application**](https://pitchprobe.vercel.app/) | [**GitHub Repository →**](https://github.com/Prayag-Srivastava/pitchprobe)
+[**Live Application**](https://pitchprobe.vercel.app/) | [**GitHub Repository**](https://github.com/Prayag-Srivastava/pitchprobe)
 
 ---
 
@@ -142,17 +142,11 @@ Worked on **Bharat Tech League (BTL) 2026**, a nationwide hackathon management p
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prayag-Srivastava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats-jet-zeta-73.vercel.app/api?username=Prayag-Srivastava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prayag-Srivastava&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-readme-stats-jet-zeta-73.vercel.app/api/top-langs/?username=Prayag-Srivastava&layout=compact&theme=tokyonight&hide_border=true&count_private=true)
 
-### Contribution Activity
-
-![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prayag-Srivastava&theme=tokyonight)
-
-### Contribution Calendar
-
-![GitHub Contribution Calendar](https://ghchart.rshah.org/Prayag-Srivastava)
+---
 
 ## Let's Connect
 
